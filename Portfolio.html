@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+    <!-- Navigation -->
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold text-blue-400">DevName.</h1>
+        <div class="space-x-6">
+            <a href="#projects" class="hover:text-blue-40  transition">Projects</a>
+            <a href="#about" class="hover:text-blue-400 transition">About</a>
+            <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="h-screen flex flex-col justify-center items-center text-center px-4">
+        <h2 class="text-5xl md:text-7xl font-extrabold mb-4">Building digital <span class="text-blue-500">experiences.</span></h2>
+        <p class="text-gray-400 text-xl max-w-2xl">I am a Full-Stack Developer specializing in building exceptional digital products.</p>
+        <a href="#projects" class="mt-8 px-8 py-3 bg-blue-600 hover:bg-blue-700 rounded-full font-bold transition">View My Work</a>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="max-w-6xl mx-auto py-20 px-4">
+        <h3 class="text-3xl font-bold mb-12 border-b border-gray-70  pb-4">Featured Projects</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Project Card 1 -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden hover:transform hover:scale-105 transition duration-300">
+                <div class="h-48 bg-gray-700"></div> <!-- Replace with <img src="..."> -->
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">E-Commerce Platform</h4>
+                    <p class="text-gray-400 mb-4">A full-stack Next.js application with Stripe integration.</p>
+                    <div class="flex gap-2">
+                        <span class="text-xs bg-blue-900 text-blue-300 px-2 py-1 rounded">React</span>
+                        <span class="text-xs bg-blue-900 text-blue-300 px-2 py-1 rounded">Node.js</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Project Card 2 -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden hover:transform hover:scale-105 transition duration-300">
+                <div class="h-48 bg-gray-700"></div> <!-- Replace with <img src="..."> -->
+                <div class="p-6">
+                    <h4 class="text-xl font-bold mb-2">AI Image Generator</h4>
+                    <p class="text-gray-400 mb-4">Using OpenAI API to generate artwork from text prompts.</p>
+                    <div class="flex gap-2">
+                        <span class="text-xs bg-blue-900 text-blue-300 px-2 py-1 rounded">Python</span>
+                        <span class="text-xs bg-blue-900 text-blue-300 px-2 py-1 rounded">API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 text-center">
+        <h3 class="text-3xl font-bold mb-4">Get In Touch</h3>
+        <p class="text-gray-400 mb-8">Currently looking for new opportunities.</p>
+        <a href="mailto:yourname@email.com" class="text-blue-400 text-2xl underline font-semibold">yourname@email.com</a>
+    </section>
+
+    <footer class="p-10 text-center text-gray-500 text-sm">
+        &copy; 2023 Your Name. Built with Tailwind CSS.
+    </footer>
+
+</body>
+</html>
+
